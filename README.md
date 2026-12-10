@@ -56,7 +56,7 @@ These products are live, and the source is public. The commit counts show that I
       <p><code>Next.js 16</code> · <code>React 19</code> · <code>Supabase + RLS</code> · <code>Gemini / OpenRouter</code> · <code>Recharts</code></p>
       <p>222 commits over 3.5 months, 180+ pull requests</p>
       <p>
-        <a href="https://budgetiq-two.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-4f46e5?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+        <a href="https://budget-iq-smoky.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-4f46e5?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" /></a>
         &nbsp;
         <a href="https://github.com/AmineMabrouk17/BudgetIQ"><img src="https://img.shields.io/badge/SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" /></a>
       </p>
