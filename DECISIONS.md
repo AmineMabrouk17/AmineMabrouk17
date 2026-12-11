@@ -105,3 +105,11 @@
 **Why:** The user installed the skill and asked for it. After the earlier unslop pass there were no dashes, fragments or stock words left, so only these five structural tells survived.
 
 **Alternative considered:** Restoring contractions, which humanizer permits but unslop banned. Not applied, because the user asked only for the humanizer pass; offered separately.
+
+## 2026-12-11 — Folia added as a fifth case study with no source link
+
+**Decision:** Folia joins the Selected work table as a third row with a live demo badge and no source badge, because the repository is private. The section intro changed from "the source is public" to "most of the source is public".
+
+**Why:** The user asked for Folia to sit beside the other cards in the same format. A link to a private repository returns 404 for a visitor, so the card carries only the demo that anyone can open.
+
+**Alternative considered:** Publishing the repository so the source badge works. Not applied, because visibility is the owner's call and the git history has not been checked for secrets.

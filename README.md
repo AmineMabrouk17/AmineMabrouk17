@@ -45,7 +45,7 @@ Some clients hear "AI" and assume they are paying for prompts. The architecture,
 
 ### Selected work
 
-These products are live, and the source is public. The commit counts show that I keep shipping after launch.
+These products are live, and the source is public for most of them. The commit counts show that I keep shipping after launch.
 
 <table width="100%">
   <tr>
@@ -99,6 +99,19 @@ These products are live, and the source is public. The commit counts show that I
         <a href="https://github.com/AmineMabrouk17/MustacharAI"><img src="https://img.shields.io/badge/SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" /></a>
       </p>
     </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Folia, a private reading library</h3>
+      <p><i>Your books and your notes stay in your own account.</i></p>
+      <p>Reading apps usually want your notes in a social feed. Folia keeps the library private: reading progress, highlights, bookmarks and multi-sentence selections save as you select them. Private PDFs up to 20 MB go to R2 and open in the browser viewer. The reader offers daylight, warm paper and night themes, keyboard shortcuts, and a text export for notes. D1 and Drizzle hold the data, and Better Auth keeps each person's library separate.</p>
+      <p><code>TanStack Start</code> · <code>React 19</code> · <code>Cloudflare Workers</code> · <code>D1 + Drizzle</code> · <code>R2</code> · <code>Better Auth</code></p>
+      <p>24 commits in two days, 4 pull requests, two releases</p>
+      <p>
+        <a href="https://folia.cast-cue.workers.dev"><img src="https://img.shields.io/badge/LIVE_DEMO-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Live Demo" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
