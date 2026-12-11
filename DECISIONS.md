@@ -113,3 +113,11 @@
 **Why:** The user asked for Folia to sit beside the other cards in the same format. A link to a private repository returns 404 for a visitor, so the card carries only the demo that anyone can open.
 
 **Alternative considered:** Publishing the repository so the source badge works. Not applied, because visibility is the owner's call and the git history has not been checked for secrets.
+
+## 2026-12-11 — Folia added as a fifth case study
+
+**Decision:** Folia appears as a third table row in the same card format, with a live demo badge and no source badge, because its repository is private.
+
+**Why:** The user asked for Folia to be presented beside the four existing case studies. The app at folia.cast-cue.workers.dev is live and public while github.com/AmineMabrouk17/Folia is private, so a source button would return a 404.
+
+**Alternative considered:** Linking the private repository anyway. Rejected because the section intro promised public source, and the sentence now reads "most of the source is public".
