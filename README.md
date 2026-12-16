@@ -88,20 +88,6 @@ These products are live, and the source is public for most of them. The commit c
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>GameStore TN, a gaming marketplace</h3>
-      <p><i>An Arabic-first marketplace built around how Tunisia actually pays.</i></p>
-      <p>Tunisian gamers buy and sell accounts through scattered Facebook posts and WhatsApp chats, with no listing, price or availability in one place. GameStore TN fixes that: a bilingual Arabic/French storefront with true RTL and LTR layouts, filters by game and price, and stock badges on every account. Buying opens WhatsApp with the listing already written, and the admin console does full CRUD plus one-click mark-as-sold. Next.js runs on Cloudflare Workers with D1 at the edge.</p>
-      <p><code>Next.js</code> · <code>React 19</code> · <code>Cloudflare Workers</code> · <code>D1</code> · <code>next-intl</code> · <code>Tailwind CSS</code> · <code>Framer Motion</code></p>
-      <p>59 commits</p>
-      <p>
-        <a href="https://gamestore-tn.cast-cue.workers.dev"><img src="https://img.shields.io/badge/LIVE_DEMO-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Live Demo" /></a>
-        &nbsp;
-        <a href="https://github.com/AmineMabrouk17/GameStore-TN"><img src="https://img.shields.io/badge/SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" /></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3>Folia, a private reading library</h3>
       <p><i>Your books and your notes stay in your own account.</i></p>
       <p>Reading apps usually want your notes in a social feed. Folia keeps the library private: reading progress, highlights, bookmarks and multi-sentence selections save as you select them. Private PDFs up to 20 MB go to R2 and open in the browser viewer. The reader offers daylight, warm paper and night themes, keyboard shortcuts, and a text export for notes. D1 and Drizzle hold the data, and Better Auth keeps each person's library separate.</p>
@@ -111,6 +97,8 @@ These products are live, and the source is public for most of them. The commit c
         <a href="https://folia.cast-cue.workers.dev"><img src="https://img.shields.io/badge/LIVE_DEMO-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Live Demo" /></a>
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>Smart-Paste Notebook, a clipboard-first notebook</h3>
       <p><i>Paste Markdown, HTML, an image or a video link and it becomes a saved block.</i></p>
@@ -146,7 +134,7 @@ My [portfolio](https://my-portfolio-seven-chi-94.vercel.app) and [other reposito
 
 | Proven in my repos | Where |
 |---|---|
-| **TypeScript · React · Next.js · Tailwind** | BudgetIQ, Cast n Cue, GameStore TN, crypto-stocks |
+| **TypeScript · React · Next.js · Tailwind** | BudgetIQ, Cast n Cue, crypto-stocks |
 | **Python** | BudgetIQ assistant backend, CI scripts |
 | **Rust** | crypto-stocks market service, Dockerised on a VPS |
 | **Go** | gotn-shop, a pluggable store scraper |
