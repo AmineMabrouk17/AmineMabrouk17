@@ -88,15 +88,15 @@ These products are live, and the source is public for most of them. The commit c
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>MustacharAI, an Arabic legal assistant</h3>
-      <p><i>It cites the article it used.</i></p>
-      <p>Tunisian legal codes sit in PDFs written in formal Arabic. Generic chatbots answer confidently, cite nothing, and sound certain about the wrong article. A retrieval pipeline covers about 15 legal codes and 3,500 articles. Arabic-aware embeddings live in ChromaDB, and the RTL interface streams a citation with every answer. Voice input and spoken answers are included, and you choose the provider: Groq, Gemini, or your own OpenRouter key from the interface.</p>
-      <p><code>FastAPI</code> · <code>ChromaDB</code> · <code>sentence-transformers</code> · <code>Next.js</code> · <code>RTL Arabic</code></p>
-      <p>72 commits, Python and TypeScript, live</p>
+      <h3>GameStore TN, a gaming marketplace</h3>
+      <p><i>An Arabic-first marketplace built around how Tunisia actually pays.</i></p>
+      <p>Tunisian gamers buy and sell accounts through scattered Facebook posts and WhatsApp chats, with no listing, price or availability in one place. GameStore TN fixes that: a bilingual Arabic/French storefront with true RTL and LTR layouts, filters by game and price, and stock badges on every account. Buying opens WhatsApp with the listing already written, and the admin console does full CRUD plus one-click mark-as-sold. Next.js runs on Cloudflare Workers with D1 at the edge.</p>
+      <p><code>Next.js</code> · <code>React 19</code> · <code>Cloudflare Workers</code> · <code>D1</code> · <code>next-intl</code> · <code>Tailwind CSS</code> · <code>Framer Motion</code></p>
+      <p>59 commits</p>
       <p>
-        <a href="https://mustachar-ai.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-4f46e5?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+        <a href="https://gamestore-tn.cast-cue.workers.dev"><img src="https://img.shields.io/badge/LIVE_DEMO-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Live Demo" /></a>
         &nbsp;
-        <a href="https://github.com/AmineMabrouk17/MustacharAI"><img src="https://img.shields.io/badge/SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" /></a>
+        <a href="https://github.com/AmineMabrouk17/GameStore-TN"><img src="https://img.shields.io/badge/SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" /></a>
       </p>
     </td>
   </tr>
@@ -111,11 +111,20 @@ These products are live, and the source is public for most of them. The commit c
         <a href="https://folia.cast-cue.workers.dev"><img src="https://img.shields.io/badge/LIVE_DEMO-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Live Demo" /></a>
       </p>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <h3>Smart-Paste Notebook, a clipboard-first notebook</h3>
+      <p><i>Paste Markdown, HTML, an image or a video link and it becomes a saved block.</i></p>
+      <p>A copied table, chart or snippet usually dies in the clipboard: note apps ask you to pick a block type, and the save step is easy to forget. Smart-Paste Notebook is built around one gesture. Paste anywhere and a global engine detects Markdown, HTML, an image or a YouTube link, renders it as a block, and auto-saves to Supabase 600 ms later. Pasted HTML runs in a sandboxed iframe with scripts, so live charts keep working. Pages are isolated by row-level security, and images live in a private bucket behind signed URLs.</p>
+      <p><code>React 19</code> · <code>Vite</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>Supabase</code> · <code>PostgreSQL + RLS</code> · <code>react-markdown</code></p>
+      <p>22 commits</p>
+      <p>
+        <a href="https://smart-paste-notebook.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-4f46e5?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+      </p>
+    </td>
   </tr>
 </table>
 
-I also built [Lumina](https://ecommerce-website-puce-beta.vercel.app/), a storefront with Stripe checkout, verified reviews and an admin console. [GameStore TN](https://gamestore-tn.cast-cue.workers.dev) is a marketplace for the Tunisian gaming scene built around how payments work here. My [portfolio](https://my-portfolio-seven-chi-94.vercel.app) and [other repositories](https://github.com/AmineMabrouk17?tab=repositories) are public.
+My [portfolio](https://my-portfolio-seven-chi-94.vercel.app) and [other repositories](https://github.com/AmineMabrouk17?tab=repositories) are public.
 
 ---
 
@@ -137,12 +146,12 @@ I also built [Lumina](https://ecommerce-website-puce-beta.vercel.app/), a storef
 
 | Proven in my repos | Where |
 |---|---|
-| **TypeScript · React · Next.js · Tailwind** | BudgetIQ, Lumina, Cast n Cue, crypto-stocks |
-| **Python** | BudgetIQ assistant backend, MustacharAI (FastAPI), CI scripts |
+| **TypeScript · React · Next.js · Tailwind** | BudgetIQ, Cast n Cue, GameStore TN, crypto-stocks |
+| **Python** | BudgetIQ assistant backend, CI scripts |
 | **Rust** | crypto-stocks market service, Dockerised on a VPS |
 | **Go** | gotn-shop, a pluggable store scraper |
 | **Solidity** | TrustlessEscrow, Foundry, deployed on Sepolia |
-| **SQL / PostgreSQL** | row-level security policies and migrations in BudgetIQ and Lumina |
+| **SQL / PostgreSQL** | row-level security policies and migrations in BudgetIQ and Smart-Paste Notebook |
 | **Bash / Shell** | telegram-ci-notify, plus CI in every repository |
 | **Astro · HTML · CSS** | landing pages and this portfolio |
 
