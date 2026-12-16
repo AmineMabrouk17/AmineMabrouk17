@@ -147,7 +147,7 @@ I integrate Stripe Checkout, Gemini, Groq, OpenAI, Anthropic, Cloudflare Workers
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,python,rust,go,solidity,postgres,supabase,cloudflare,stripe,docker,git,githubactions&perline=8" />
+    <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,python,rust,go,solidity,postgres,supabase,cloudflare,docker,git,githubactions&perline=8" />
   </a>
 </p>
 
